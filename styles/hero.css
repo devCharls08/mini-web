@@ -1,0 +1,28 @@
+.hero-section {
+    background-color: rgb(194, 191, 191);
+}
+
+.hero-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    width: 30rem;
+    color: var(--primary);
+}
+
+.hero-image {
+    width: 30rem;
+    height: 30rem;
+    background-color: black;
+}
+
+.hero-image img {
+    width: 30rem;
+    height: 30rem;
+    object-fit: cover;
+    border-radius: 50px;
+    border: circle;
+}
